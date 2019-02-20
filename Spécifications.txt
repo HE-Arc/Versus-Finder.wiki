@@ -1,0 +1,28 @@
+
+Acceuil
+	liste des jeux avec joueurs qui recherchent un opposant sur l'acceuil à côté de l'agenda
+
+Agenda
+	Disponibilité
+	Match agendés
+
+BDD
+	Joueur
+	Personnage
+	Match
+	Jeux
+	Stats
+
+Edition
+	Profil
+		Pseudo
+		Niveau
+		Nintendo Code
+	Matchs
+		Modification des disponibilités
+		Annulation de match prévu
+
+Nice to have
+	Persos préférés du joueur en fond sur son profil
+	Discord, channel pour joueur bindés
+	
