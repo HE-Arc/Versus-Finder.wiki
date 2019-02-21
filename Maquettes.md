@@ -2,7 +2,7 @@
 Ci-dessous se trouvent les maquettes des interfaces de "Versus-Finder"
 
 ### Acceuil
-![acceuil](./mockups/acceuil.png)
+![acceuil](./mockups/accueil.png)
 
 ### Inscription
 ![inscription](./mockups/inscription.png)
