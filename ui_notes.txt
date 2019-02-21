@@ -1,0 +1,20 @@
+Une page par jeu
+Affichage de stats
+Graph sympa, agenda des matchs pour le jeu
+Recherche (avancée) pour le jeu
+	Date
+	Niveau
+	Perso
+	
+
+Accès depuis la sidebar
+
+Profil
+	Perso préféré
+	Niveau -> sidebar, 10 crans, début, intermédiaire, expert
+	Blacklist de persos
+	
+	
+ToThink
+	Recherche, choix du personnage avec une grille de sélection, grisé, non grisé
+	Système de swipe ?
