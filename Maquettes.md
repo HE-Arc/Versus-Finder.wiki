@@ -13,6 +13,9 @@ Ci-dessous se trouvent les maquettes des interfaces de "Versus-Finder"
 ### Nouveau versus
 ![nouveau versus](./mockups/nouveau-versus.png)
 
+### Détails d'un match
+![match](./mockups/match.png)
+
 ### Page d'un jeu
 ![page d'un jeu](./mockups/smash-page.png)
 
